@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>For you</title>
+
+</head>
+
+<body>
+
+<h1 id="judul">Halo my pacar.klik tombol dibawah secara berurutan yaa</h1>
+
+<button onclick="document.getElementById('judul').innerHTML='tentu saja ini khusus untuk anak mg acang'">
+
+1
+
+</button>
+
+<button onclick="document.getElementById('judul').innerHTML='kamu mau tahu kenapa aku cita sama kamu?'">
+
+2
+
+</button>
+
+<button onclick="document.getElementById('judul').innerHTML='karena...'">
+
+3
+
+</button>
+
+<button onclick="document.getElementById('judul').innerHTML='aku tak pandai merangkai rayuan.tidak pula lihai memilih kata-kata yg sempurna. aku hanya pandai mengingat hal-hal kecil tentangmu, caramu tertawa apa adanya. suaramu yg menenangkan hatiku yg terlalu berisik.dan caramu tetap menjadi dirimu sendiri, di dunia yg sering meminta untuk berpura-pura.kau memang bukan manusia tanpa cela,sebab sempurna hanya milik sang pencipta. aku tak ingin mencintaimu bukan karena segalanya terasa indah, aku ingin mencintaimu pada hal-hal sederhana yg mungkin tidak disadari siapa-siapa.dan pada akhirnya yg paling membuatku jatuh hati bukan tentang kesempurnaan, melainkan ketulusanmu untuk menjadi dirimu sendiri.'">
+
+4
+
+</button>
+
+<button onclick="document.getElementById('judul').innerHTML='intinya aku mencintaimu itu adalah. itu karena diri kamu sendiri'">
+
+5
+
+</button>
+
+</body>
+
+</html>
